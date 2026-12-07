@@ -1,0 +1,1 @@
+Put your PDF in this folder and name it exactly: book.pdf
